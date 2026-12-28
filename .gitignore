@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# data
+data/
+res/
+*.dcm
+*.nii
+masks/
+axials/
+heatmaps_raw/
+thickness_results_*.csv
